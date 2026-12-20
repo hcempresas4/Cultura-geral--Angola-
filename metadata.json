@@ -1,0 +1,6 @@
+{
+  "name": "Cultura Geral Angola",
+  "description": "Plataforma PWA de estudo, simulados com cronómetro, desafio diário e biblioteca digital para concursos públicos e cultura geral de Angola.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

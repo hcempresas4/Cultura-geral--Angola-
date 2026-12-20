@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="108" fill="#0B1F3A"/>
+  <rect x="36" y="36" width="440" height="440" rx="84" fill="none" stroke="#10B981" stroke-opacity="0.25" stroke-width="6"/>
+  <!-- Open book emblem -->
+  <path d="M116 172c0-16 12-28 28-28h96c12 0 16 8 16 16v188c-24-12-62-16-112-8-16 2-28-10-28-26V172z" fill="#FFFFFF"/>
+  <path d="M396 172c0-16-12-28-28-28h-96c-12 0-16 8-16 16v188c24-12 62-16 112-8 16 2 28-10 28-26V172z" fill="#10B981"/>
+  <!-- Accent bookmark & center spine -->
+  <rect x="248" y="152" width="16" height="202" rx="8" fill="#0B1F3A"/>
+  <path d="M312 144v84l20-14 20 14v-84z" fill="#0B1F3A"/>
+  <!-- Bottom academic bar -->
+  <rect x="148" y="376" width="216" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.9"/>
+</svg>
